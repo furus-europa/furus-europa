@@ -96,6 +96,17 @@
   footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
   footer b{color:#fff;font-size:18px}
   footer p{font-size:13.5px}
+
+  .trust{background:#e9f8f1;border:1px solid #bfe8d6;color:#0b6b4a;border-radius:12px;padding:12px 16px;font-size:14px;margin:0 auto 22px;max-width:760px;text-align:center}
+  .filters.sub button{font-size:13px;padding:6px 14px}
+  .tag.closed{background:#fde8e8;color:#b42318}
+  .count{text-align:center;color:var(--muted);font-size:13px;margin:-8px 0 20px}
+  .src{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#f4f7ff;border:1.5px solid #c7d6fb;border-radius:12px;padding:10px 12px;margin-top:4px}
+  .src-l{display:flex;flex-direction:column;line-height:1.35}
+  .src-t{font-size:12px;color:var(--muted);font-weight:700}
+  .src-d{font-size:14px;font-weight:700;color:var(--ink);word-break:break-all}
+  .opp .go{background:var(--blue);color:#fff;font-weight:700;border-radius:9px;padding:8px 14px;font-size:14px;display:inline-block}
+  .opp .go:hover{background:#173fa8}
 </style>
 </head>
 <body>
@@ -121,9 +132,9 @@
 </div>
 
 <div class="stats">
-  <div><b>3</b><span>أقسام رئيسية</span></div>
-  <div><b>27+</b><span>دولة أوروبية</span></div>
-  <div><b>رسمي</b><span>روابط من المصدر مباشرة</span></div>
+  <div><b>29</b><span>فرصة مدرجة</span></div>
+  <div><b>22</b><span>مفتوحة أو قادمة أو متجددة</span></div>
+  <div><b>100%</b><span>برابط المصدر الرسمي</span></div>
   <div><b>مجاني</b><span>بدون أي رسوم</span></div>
 </div>
 
@@ -137,17 +148,17 @@
       <div class="cat">
         <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg></div>
         <h3>منح دراسية</h3>
-        <p>منح بكالوريوس وماجستير ممولة كليا أو جزئيا في جامعات أوروبا، مثل Erasmus Mundus وEiffel وStipendium Hungaricum.</p>
+        <p>منح بكالوريوس وماجستير ودكتوراه في كل المجالات: طب، هندسة، علوم، فنون، قانون وإدارة.</p>
       </div>
       <div class="cat">
         <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
-        <h3>تدريب وتأهيل</h3>
-        <p>دورات تدريبية قصيرة وتبادلات شبابية ضمن برامج Erasmus+ لتطوير مهاراتك المهنية والشخصية.</p>
+        <h3>تدريب وعمل</h3>
+        <p>دورات Erasmus+، تدريب المؤسسات الأوروبية، ووظائف وفرص بحثية عبر بوابات الاتحاد الرسمية.</p>
       </div>
       <div class="cat">
         <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
         <h3>تطوع</h3>
-        <p>برامج تطوع ممولة بالكامل مثل فيلق التضامن الأوروبي، تشمل السكن والمعيشة وتذاكر السفر.</p>
+        <p>فيلق التضامن الأوروبي: تطوع فردي وجماعي وتدريب ومشاريع، مع الأهلية حسب بلد الإقامة.</p>
       </div>
     </div>
   </div>
@@ -160,73 +171,411 @@
       <p>فرص حقيقية من مصادرها الرسمية، مع آخر موعد للتقديم</p>
     </div>
     <div class="update-note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg> آخر تحديث: <b>3 ديسمبر 2026</b> · تُراجع القائمة وتُحدَّث كل أسبوع</div>
-    <div class="filters">
-      <button class="on" data-f="all">الكل</button>
-      <button data-f="scholar">منح دراسية</button>
-      <button data-f="train">تدريب</button>
-      <button data-f="vol">تطوع</button>
+    <div class="trust"><b>كل فرصة هنا لها رابط رسمي.</b> في كل بطاقة صندوق «المصدر الرسمي» يعرض اسم الموقع الأصلي وزرا يفتحه مباشرة. لا نطلب أي مبلغ ولا نتوسط في التقديم. افتح الرابط وتأكد بنفسك قبل أي خطوة.</div>
+    <div class="filters" id="catF">
+      <button class="on" data-f="all">الكل (29)</button>
+      <button data-f="scholar">منح دراسية (18)</button>
+      <button data-f="train">تدريب وعمل (6)</button>
+      <button data-f="vol">تطوع (5)</button>
     </div>
+    <div class="filters sub" id="stF">
+      <button class="on" data-s="all">كل الحالات</button>
+      <button data-s="open">مفتوح الآن</button>
+      <button data-s="soon">يفتح قريبا</button>
+      <button data-s="roll">تقديم متجدد</button>
+      <button data-s="closed">مغلق حاليا</button>
+    </div>
+    <div class="filters sub" id="flF">
+      <button class="on" data-fl="all">كل المجالات</button>
+      <button class="" data-fl="health">طب وصحة</button>
+      <button class="" data-fl="eng">هندسة وتقنية</button>
+      <button class="" data-fl="sci">علوم</button>
+      <button class="" data-fl="arts">فنون وتصميم</button>
+      <button class="" data-fl="soc">إدارة وقانون وسياسة</button>
+    </div>
+    <div class="count" id="cnt"></div>
     <div class="opps" id="oppList">
 
-      <div class="opp" data-c="scholar">
-        <div class="tags"><span class="tag open">مفتوح الآن</span><span class="tag funded">ممول بالكامل</span><span class="tag type">ماجستير</span></div>
+      <div class="opp" data-c="scholar" data-s="open" data-fl="all">
+        <div class="tags"><span class="tag open">مفتوح الآن</span><span class="tag type">ممول بالكامل</span><span class="tag type">ماجستير</span></div>
         <h3>Erasmus Mundus Joint Masters</h3>
         <div class="country">كل دول الاتحاد الأوروبي</div>
         <p>منح ماجستير مشتركة تدرس فيها في دولتين أوروبيتين أو أكثر. تغطي الرسوم والمعيشة والسفر والتأمين. التقديم مباشرة لكل برنامج عبر موقعه.</p>
         <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح الآن</b> — معظم البرامج تقبل حتى يناير 2027 (كل برنامج له موعده)</div>
-        <div class="meta">الجهة: المفوضية الأوروبية · المستوى: بكالوريوس أو ما يعادله فأعلى</div>
-        <a class="go" href="https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters" target="_blank" rel="noopener">الموقع الرسمي ←</a>
+        <div class="meta">الجهة: المفوضية الأوروبية · المستوى: بكالوريوس أو ما يعادله فأعلى · كل التخصصات (حسب البرنامج)</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">erasmus-plus.ec.europa.eu</span></div>
+          <a class="go" href="https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters" target="_blank" rel="noopener">صفحة Erasmus Mundus الرسمية ↗</a>
+        </div>
       </div>
 
-      <div class="opp" data-c="scholar">
-        <div class="tags"><span class="tag open">مفتوح الآن</span><span class="tag funded">ممول</span><span class="tag type">ماجستير / دكتوراه</span></div>
+      <div class="opp" data-c="scholar" data-s="open" data-fl="health eng sci soc">
+        <div class="tags"><span class="tag open">مفتوح الآن</span><span class="tag type">ممول</span><span class="tag type">ماجستير / دكتوراه</span></div>
         <h3>منحة إيفل للتميز (Eiffel)</h3>
         <div class="country">فرنسا</div>
-        <p>منحة الحكومة الفرنسية للطلاب المتفوقين في الماجستير والدكتوراه: راتب شهري وسفر وتأمين وإقامة ثقافية.</p>
-        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> آخر موعد: <b>6 يناير 2027</b> (وصول الملف لكامبوس فرانس)</div>
+        <p>منحة الحكومة الفرنسية للطلاب المتفوقين: راتب شهري وسفر وتأمين وإقامة ثقافية. المجالات: الأحياء والصحة، التحول البيئي، الرياضيات والعلوم الرقمية، علوم الهندسة، التاريخ واللغة الفرنسية، القانون والعلوم السياسية، الاقتصاد والإدارة.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> آخر موعد: <b>6 يناير 2027</b> (الصفحة الرسمية تذكر أيضا 8 يناير في موضع آخر، فاعتمد الأقرب)</div>
         <div class="warn">مهم: التقديم لا يكون مباشرة من الطالب، بل عن طريق الجامعة الفرنسية التي قبلتك. قدم أولا للجامعة واطلب ترشيحك للمنحة.</div>
         <div class="meta">الجهة: Campus France · النتائج: من 12 أبريل 2027</div>
-        <a class="go" href="https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence" target="_blank" rel="noopener">الموقع الرسمي ←</a>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">campusfrance.org</span></div>
+          <a class="go" href="https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program" target="_blank" rel="noopener">صفحة Eiffel في Campus France ↗</a>
+        </div>
       </div>
 
-      <div class="opp" data-c="scholar">
-        <div class="tags"><span class="tag soon">يفتح قريبا</span><span class="tag funded">ممول بالكامل</span><span class="tag type">بكالوريوس / ماجستير / دكتوراه</span></div>
+      <div class="opp" data-c="scholar" data-s="open" data-fl="soc health eng sci">
+        <div class="tags"><span class="tag open">المرحلة 1 مفتوحة</span><span class="tag type">ممول بالكامل</span><span class="tag type">ماجستير</span></div>
+        <h3>منحة المعهد السويدي للمهنيين العالميين (SI)</h3>
+        <div class="country">السويد</div>
+        <p>ماجستير بمنحة كاملة في السويد في الحوكمة، الصحة العامة، ريادة الأعمال والابتكار، وعلوم التقنية والهندسة (STEM). تشترط خبرة عمل وقيادة. من الدول المؤهلة: مصر والعراق والأردن والمغرب (34 دولة).</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> المرحلة 1: التقديم للجامعة السويدية <b>حتى 15 يناير 2027</b> · المرحلة 2: بوابة المنحة <b>8–24 فبراير 2027</b></div>
+        <div class="meta">الجهة: Swedish Institute · الإعلان: 22 أبريل 2027 · السودان والكويت غير مدرجين في الدول المؤهلة</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">si.se</span></div>
+          <a class="go" href="https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/" target="_blank" rel="noopener">صفحة المنحة في المعهد السويدي ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="open" data-fl="all">
+        <div class="tags"><span class="tag open">مفتوح الآن</span><span class="tag type">مساهمة 5000 يورو</span><span class="tag type">بكالوريوس / ماجستير</span></div>
+        <h3>NL Scholarship (هولندا)</h3>
+        <div class="country">هولندا</div>
+        <p>مساهمة قدرها 5000 يورو في السنة الأولى للطلاب من خارج المنطقة الاقتصادية الأوروبية في جامعات هولندية مشاركة. ليست منحة كاملة الرسوم.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> باب 2027-2028 <b>مفتوح</b> — الموعد يحدده كل معهد (مثال: 1 فبراير 2027 في VU Amsterdam)</div>
+        <div class="meta">الجهة: Nuffic ووزارة التعليم الهولندية · تقدم عبر الجامعة التي تختارها</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">studyinnl.org</span></div>
+          <a class="go" href="https://www.studyinnl.org/finances/nl-scholarship" target="_blank" rel="noopener">صفحة NL Scholarship الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="open" data-fl="all">
+        <div class="tags"><span class="tag open">مفتوح الآن</span><span class="tag type">ممول</span><span class="tag type">بحث 4–10 أشهر</span></div>
+        <h3>Ernst Mach: جامعات العلوم التطبيقية في النمسا</h3>
+        <div class="country">النمسا</div>
+        <p>لطلاب البكالوريوس والماجستير من خارج أوروبا: زيارة بحثية 4 إلى 10 أشهر في جامعة علوم تطبيقية نمساوية.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> آخر موعد: <b>1 فبراير 2027</b></div>
+        <div class="meta">الجهة: OeAD (الوكالة النمساوية للتعاون التعليمي)</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">oead.at</span></div>
+          <a class="go" href="https://oead.at/en/news/article/2026/09/oead-scholarship-programmes-and-further-grants-to-austria-for-2027-28" target="_blank" rel="noopener">إعلان OeAD الرسمي ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="soon" data-fl="all">
+        <div class="tags"><span class="tag soon">يفتح قريبا</span><span class="tag type">ممول بالكامل</span><span class="tag type">بكالوريوس / ماجستير / دكتوراه</span></div>
         <h3>Stipendium Hungaricum</h3>
         <div class="country">المجر</div>
-        <p>منحة الحكومة المجرية الأشهر للطلاب الأجانب: إعفاء كامل من الرسوم، راتب شهري، سكن أو بدل سكن، وتأمين صحي.</p>
-        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم لعام 2026/27 أُغلق — <b>تقديم 2027/28 يفتح قريبا</b> حسب الموقع الرسمي</div>
-        <div class="meta">الجهة: Tempus Public Foundation · السودان من الدول المشاركة تاريخيا — تأكد عند فتح الباب</div>
-        <a class="go" href="https://stipendiumhungaricum.hu/" target="_blank" rel="noopener">الموقع الرسمي ←</a>
+        <p>منحة الحكومة المجرية للطلاب الأجانب: إعفاء كامل من الرسوم، راتب شهري، سكن أو بدل سكن، وتأمين صحي.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> تقديم 2026/27 <b>أُغلق</b> — تقديم 2027/28 يفتح قريبا حسب الموقع الرسمي (لم يُعلن تاريخ)</div>
+        <div class="meta">الجهة: Tempus Public Foundation · الدول المشاركة تتغير كل سنة: تأكد من قائمة بلدك</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">stipendiumhungaricum.hu</span></div>
+          <a class="go" href="https://stipendiumhungaricum.hu/" target="_blank" rel="noopener">الموقع الرسمي للمنحة ↗</a>
+        </div>
       </div>
 
-      <div class="opp" data-c="vol">
-        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag funded">ممول بالكامل</span><span class="tag type">تطوع</span></div>
-        <h3>فيلق التضامن الأوروبي (ESC)</h3>
-        <div class="country">كل دول الاتحاد الأوروبي</div>
-        <p>تطوع من أسبوعين حتى 12 شهرا في مشاريع مجتمعية، مع سكن ومعيشة وتذاكر سفر وتأمين ومصروف جيب. سجل في البوابة وقدم على المشاريع المعروضة.</p>
-        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح طوال السنة</b> — مشاريع جديدة تُنشر باستمرار ولكل مشروع موعده</div>
-        <div class="meta">الجهة: بوابة الشباب الأوروبية · العمر: 18–30 سنة</div>
-        <a class="go" href="https://youth.europa.eu/solidarity_en" target="_blank" rel="noopener">الموقع الرسمي ←</a>
-      </div>
-
-      <div class="opp" data-c="train">
-        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag funded">ممول</span><span class="tag type">تدريب قصير</span></div>
-        <h3>دورات Erasmus+ التدريبية والتبادل الشبابي</h3>
-        <div class="country">كل دول الاتحاد الأوروبي</div>
-        <p>دورات من 5 إلى 21 يوما في القيادة والمهارات الرقمية وريادة الأعمال، بتمويل يغطي السفر والإقامة. ابحث في التقويم الأوروبي للتدريب عن الدورات المفتوحة للمشاركين.</p>
-        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مواعيد متجددة</b> — كل دورة في التقويم لها آخر موعد خاص</div>
-        <div class="meta">الجهة: SALTO-YOUTH / Erasmus+ · العمر: غالبا 18–30 سنة</div>
-        <a class="go" href="https://trainings.salto-youth.net/" target="_blank" rel="noopener">التقويم الرسمي ←</a>
-      </div>
-
-      <div class="opp" data-c="scholar">
-        <div class="tags"><span class="tag roll">مواعيد متفرقة</span><span class="tag funded">ممول</span><span class="tag type">بكالوريوس / ماجستير / دكتوراه</span></div>
-        <h3>منح DAAD</h3>
+      <div class="opp" data-c="scholar" data-s="soon" data-fl="all">
+        <div class="tags"><span class="tag soon">يفتح قريبا</span><span class="tag type">ممول</span><span class="tag type">ماجستير / دكتوراه</span></div>
+        <h3>منحة مؤسسة هاينريش بول</h3>
         <div class="country">ألمانيا</div>
-        <p>أكبر مؤسسة تمويل دراسي في ألمانيا. استخدم قاعدة بيانات المنح وابحث بجنسيتك ومستواك الدراسي لتجد البرامج المفتوحة ومواعيدها.</p>
-        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> المواعيد: <b>تختلف حسب البرنامج</b> — راجع قاعدة البيانات الرسمية</div>
-        <div class="meta">الجهة: الهيئة الألمانية للتبادل الأكاديمي</div>
-        <a class="go" href="https://www.daad.de/en/" target="_blank" rel="noopener">الموقع الرسمي ←</a>
+        <p>منح لخريجي الدول (الأولوية لدول DAC) لدراسة ماجستير أو دكتوراه في ألمانيا في كل التخصصات. الماجستير بشرط برنامج من 4 فصول أو أكثر.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> بوابة التقديم تفتح <b>15 يناير 2027</b> وتغلق <b>1 مارس 2027</b></div>
+        <div class="meta">الجهة: Heinrich Böll Stiftung · الأولوية لمن لم يقم في ألمانيا بعد</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">boell.de</span></div>
+          <a class="go" href="https://www.boell.de/en/scholarships" target="_blank" rel="noopener">صفحة المنح الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="soon" data-fl="all">
+        <div class="tags"><span class="tag soon">يفتح قريبا</span><span class="tag type">ممول</span><span class="tag type">دراسات عليا</span></div>
+        <h3>منحة الحكومة الأيرلندية للتعليم الدولي (GOI-IES)</h3>
+        <div class="country">أيرلندا</div>
+        <p>منحة للطلاب المتميزين من خارج الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية في جامعات أيرلندية.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> معلومات دورة 2027 <b>ستنشر على الصفحة الرسمية</b> ولم تُعلن مواعيدها بعد</div>
+        <div class="meta">الجهة: هيئة التعليم العالي الأيرلندية (HEA)</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">hea.ie</span></div>
+          <a class="go" href="https://hea.ie/policy/internationalisation/goi-ies/" target="_blank" rel="noopener">صفحة HEA الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول</span><span class="tag type">كل المستويات</span></div>
+        <h3>قاعدة بيانات منح DAAD</h3>
+        <div class="country">ألمانيا</div>
+        <p>أكبر مؤسسة تمويل دراسي في ألمانيا. قاعدة البيانات الرسمية تتيح البحث بجنسيتك ومستواك وتخصصك، وتعرض مواعيد كل برنامج.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> المواعيد: <b>تختلف حسب البرنامج</b> — كل برنامج له موعد في قاعدة البيانات</div>
+        <div class="meta">الجهة: الهيئة الألمانية للتبادل الأكاديمي (DAAD) · كل التخصصات</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">www2.daad.de</span></div>
+          <a class="go" href="https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/" target="_blank" rel="noopener">قاعدة بيانات DAAD الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول</span><span class="tag type">ماجستير / دكتوراه</span></div>
+        <h3>DAAD EPOS: دراسات عليا مرتبطة بالتنمية</h3>
+        <div class="country">ألمانيا</div>
+        <p>منح فردية لخريجي الدول النامية من كل التخصصات ولديهم خبرة عملية سنتين على الأقل، لدراسة ماجستير (وأحيانا دكتوراه) في برامج ألمانية محددة. المنحة 992 يورو شهريا للماجستير مع تأمين وبدل سفر.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مباشرة للبرنامج</b> — لكل برنامج موعد في قائمة 2027/2028 الرسمية</div>
+        <div class="meta">الجهة: DAAD · تحقق من قائمة الدول المؤهلة في الصفحة الرسمية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">www2.daad.de</span></div>
+          <a class="go" href="https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777" target="_blank" rel="noopener">صفحة EPOS في DAAD ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول</span><span class="tag type">ماجستير / دكتوراه</span></div>
+        <h3>منحة مؤسسة كونراد أديناور (KAS)</h3>
+        <div class="country">ألمانيا</div>
+        <p>منح شهرية للطلاب الدوليين في الدرجات الجامعية أو الدكتوراه في ألمانيا، في كل التخصصات (عدا الطب البشري وطب الأسنان بنظام الامتحان الحكومي).</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> آخر موعد سنوي: <b>15 يوليو</b> (12 ظهرا)</div>
+        <div class="meta">الجهة: Konrad-Adenauer-Stiftung · عبر قاعدة DAAD الرسمية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">www2.daad.de</span></div>
+          <a class="go" href="https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=10000108" target="_blank" rel="noopener">صفحة KAS في قاعدة DAAD ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="closed" data-fl="all">
+        <div class="tags"><span class="tag closed">مغلق حاليا</span><span class="tag type">ممول جزئيا</span><span class="tag type">ماجستير / دكتوراه</span></div>
+        <h3>منح الحكومة الإيطالية (MAECI)</h3>
+        <div class="country">إيطاليا</div>
+        <p>منح شهرية للطلاب الأجانب للدراسة والبحث في إيطاليا. تقدم عبر بوابة Study in Italy.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة 2026/27 أُغلقت <b>26 مارس 2026</b> — لم تُعلن دورة 2027/28 بعد</div>
+        <div class="meta">الجهة: وزارة الخارجية الإيطالية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">esteri.it</span></div>
+          <a class="go" href="https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/" target="_blank" rel="noopener">صفحة الوزارة الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="closed" data-fl="all">
+        <div class="tags"><span class="tag closed">مغلق حاليا</span><span class="tag type">ممول</span><span class="tag type">دراسات عليا</span></div>
+        <h3>منح الحكومة الرومانية (وزارة الخارجية)</h3>
+        <div class="country">رومانيا</div>
+        <p>برنامج سنوي لمواطني الدول خارج الاتحاد الأوروبي للدراسة في الجامعات الرومانية.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة 2026/27 أُغلقت <b>31 مارس 2026</b> — أُطلقت في 16 فبراير 2026، والدورة القادمة لم تُعلن</div>
+        <div class="meta">الجهة: وزارة الخارجية الرومانية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">studyinromania.gov.ro</span></div>
+          <a class="go" href="https://studyinromania.gov.ro/mfa_2026-2027" target="_blank" rel="noopener">صفحة البرنامج الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="closed" data-fl="all">
+        <div class="tags"><span class="tag closed">مغلق حاليا</span><span class="tag type">ممول</span><span class="tag type">بكالوريوس / دراسات عليا</span></div>
+        <h3>منح الحكومة اليونانية</h3>
+        <div class="country">اليونان</div>
+        <p>منح للأجانب في الجامعات اليونانية الحكومية. للدراسات العليا يلزم قبول في برنامج بلا رسوم يُدرَّس بالإغريقية.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة 2026/27 أُغلقت <b>27 يوليو 2026</b> — تُقدَّم عبر السفارة اليونانية</div>
+        <div class="meta">الجهة: وزارة الخارجية اليونانية · قائمة الدول المؤهلة تُنشر كل عام</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">mfa.gr</span></div>
+          <a class="go" href="https://www.mfa.gr/missionsabroad/en/lebanon-en/news/scholarship-programme-for-undergraduate-and-postgraduate-studies-at-greek-universities-academic-year-2026-2027.html" target="_blank" rel="noopener">إعلان الوزارة الرسمي ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="closed" data-fl="all">
+        <div class="tags"><span class="tag closed">مغلق حاليا</span><span class="tag type">ممول</span><span class="tag type">ماجستير / دكتوراه</span></div>
+        <h3>منح الحكومة التشيكية للدول النامية</h3>
+        <div class="country">التشيك</div>
+        <p>تغطي الرسوم وتأمين صحي ودعم المعيشة لبرامج ماجستير ودكتوراه مختارة بالإنجليزية. مخصصة لمواطني دول محددة (منها فلسطين وموريتانيا).</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة 2027/28 أُغلقت <b>30 سبتمبر 2026</b> — التقديم عبر سفارة التشيك</div>
+        <div class="meta">الجهة: وزارة التعليم التشيكية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">msmt.gov.cz</span></div>
+          <a class="go" href="https://msmt.gov.cz/media/wp-content/uploads/2026/08/Guidelines_2026.pdf" target="_blank" rel="noopener">دليل الوزارة الرسمي ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="closed" data-fl="all">
+        <div class="tags"><span class="tag closed">مغلق حاليا</span><span class="tag type">ممول</span><span class="tag type">إقامة 1–10 أشهر</span></div>
+        <h3>البرنامج الوطني للمنح السلوفاكي (NSP)</h3>
+        <div class="country">سلوفاكيا</div>
+        <p>لطلاب الماجستير والدكتوراه والباحثين من الخارج لإقامة دراسة أو بحث قصيرة في سلوفاكيا.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> آخر دورة أُغلقت <b>30 أبريل 2026</b> — الدورات السابقة كانت 30 أبريل و31 أكتوبر، والقادمة لم تُعلن</div>
+        <div class="meta">الجهة: SAIA بتكليف من وزارة التعليم السلوفاكية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">scholarships.sk</span></div>
+          <a class="go" href="https://www.scholarships.sk/en/news/" target="_blank" rel="noopener">صفحة البرنامج الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="closed" data-fl="soc">
+        <div class="tags"><span class="tag closed">مغلق حاليا</span><span class="tag type">ممول</span><span class="tag type">ماجستير</span></div>
+        <h3>DAAD هيلموت شميدت: السياسات العامة والحوكمة</h3>
+        <div class="country">ألمانيا</div>
+        <p>منح ماجستير في السياسات العامة والحكم الرشيد لمهنيين من الدول النامية.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة 2027 <b>مغلقة</b> — الدورة القادمة لم تُعلن</div>
+        <div class="meta">الجهة: DAAD</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">static.daad.de</span></div>
+          <a class="go" href="https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_helmut_schmidt_programme_current_announcement.pdf" target="_blank" rel="noopener">إعلان DAAD الرسمي ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="scholar" data-s="closed" data-fl="arts">
+        <div class="tags"><span class="tag closed">مغلق حاليا</span><span class="tag type">ممول</span><span class="tag type">ماجستير</span></div>
+        <h3>DAAD منح الفنون والتصميم والسينما</h3>
+        <div class="country">ألمانيا</div>
+        <p>دراسات عليا في الفنون الجميلة والتصميم والتواصل البصري والسينما في ألمانيا. التقديم بملف أعمال. مجال العمارة له منحة منفصلة (آخر موعد كان 23 سبتمبر 2026).</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة 2027/28 أُغلقت <b>15 أكتوبر 2026</b> — القادمة لم تُعلن بعد</div>
+        <div class="meta">الجهة: DAAD · يلزم ملف أعمال (Portfolio)</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">www2.daad.de</span></div>
+          <a class="go" href="https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135742" target="_blank" rel="noopener">صفحة المنحة في DAAD ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="train" data-s="soon" data-fl="all">
+        <div class="tags"><span class="tag soon">يفتح قريبا</span><span class="tag type">مدفوع</span><span class="tag type">5 أشهر</span></div>
+        <h3>Blue Book: تدريب المفوضية الأوروبية</h3>
+        <div class="country">بروكسل ولوكسمبورغ</div>
+        <p>تدريب مدفوع لخريجي الجامعات (بكالوريوس 3 سنوات على الأقل) في سياسات الاتحاد الأوروبي وإدارته، يشمل التقنية والترجمة والتدريب المهني.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة أكتوبر 2027: التسجيل <b>15 فبراير – 12 مارس 2027</b> (10 صباحا بتوقيت بروكسل)</div>
+        <div class="warn">الأماكن لغير مواطني الاتحاد الأوروبي محدودة جدا. اقرأ صفحة شروط التقديم قبل البدء.</div>
+        <div class="meta">مفتوح لمواطني الاتحاد الأوروبي، وعدد محدود من الأماكن لغير الأوروبيين في إدارات محددة</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">traineeships.ec.europa.eu</span></div>
+          <a class="go" href="https://traineeships.ec.europa.eu/about/calendar-sessions_en" target="_blank" rel="noopener">جدول الدورات الرسمي ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="train" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول</span><span class="tag type">تدريب قصير</span></div>
+        <h3>دورات Erasmus+ التدريبية (SALTO)</h3>
+        <div class="country">كل دول الاتحاد الأوروبي</div>
+        <p>دورات من 5 إلى 21 يوما في القيادة والمهارات الرقمية وريادة الأعمال، بتمويل يغطي السفر والإقامة. التقويم الأوروبي للتدريب يعرض الدورات المفتوحة للمشاركين.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مواعيد متجددة</b> — كل دورة لها آخر موعد خاص</div>
+        <div class="meta">الجهة: SALTO-YOUTH / Erasmus+ · العمر غالبا 18–30 سنة</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">trainings.salto-youth.net</span></div>
+          <a class="go" href="https://trainings.salto-youth.net/" target="_blank" rel="noopener">التقويم الرسمي ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="train" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول</span><span class="tag type">تبادل شبابي</span></div>
+        <h3>التبادل الشبابي Erasmus+</h3>
+        <div class="country">الاتحاد الأوروبي والدول المجاورة</div>
+        <p>مشاريع من 5 إلى 21 يوما يجتمع فيها 16 إلى 60 شابا من دول مختلفة، والمنحة تغطي السفر والتكاليف.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>عبر منظمات الشباب</b> أو مجموعة شبابية غير رسمية (13–30 سنة)</div>
+        <div class="warn">ليس مفتوحا للأفراد: تحتاج منظمة أو مجموعة شبابية تقدم المشروع.</div>
+        <div class="meta">لا يمكن التقديم كفرد: تواصل مع الوكالة الوطنية لـ Erasmus+ في بلدك أو مع منظمة شبابية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">youth.europa.eu</span></div>
+          <a class="go" href="https://youth.europa.eu/go-abroad/school-and-youth-exchanges/erasmus-youth-exchanges-all-you-need-know_en" target="_blank" rel="noopener">بوابة الشباب الأوروبية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="train" data-s="roll" data-fl="soc">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">مدفوع</span><span class="tag type">5 أشهر</span></div>
+        <h3>تدريب البرلمان الأوروبي (Schuman)</h3>
+        <div class="country">بروكسل ولوكسمبورغ وستراسبورغ</div>
+        <p>تدريب مدفوع لخريجي الجامعات في مجالات منها السياسات والقانون والإعلام والتقنية والإدارة.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> دورة أكتوبر: التقديم من <b>1 إلى 31 مايو</b> (حسب صفحة مكتب البرلمان في برلين)</div>
+        <div class="warn">معظم الأماكن لمواطني الاتحاد الأوروبي والدول المرشحة. راجع شروط الجنسية قبل التقديم.</div>
+        <div class="meta">يشترط جنسية دولة في الاتحاد أو مرشحة للانضمام، وعدد محدود جدا من الأماكن لجنسيات أخرى</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">europarl.europa.eu</span></div>
+          <a class="go" href="https://www.europarl.europa.eu/at-your-service/en/work-with-us/traineeships" target="_blank" rel="noopener">صفحة التدريب في البرلمان ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="train" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">وظائف</span><span class="tag type">كل المهن</span></div>
+        <h3>EURES: وظائف في أوروبا</h3>
+        <div class="country">كل دول الاتحاد الأوروبي</div>
+        <p>بوابة الاتحاد الأوروبي الرسمية لوظائف أوروبا في كل المهن والتخصصات، من الطب والهندسة والتقنية إلى الحرف والخدمات.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح دائما</b> — لكل وظيفة موعدها عند صاحب العمل</div>
+        <div class="meta">الجهة: الاتحاد الأوروبي (EURES) · تحقق من شروط الإقامة والعمل لكل وظيفة</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">eures.europa.eu</span></div>
+          <a class="go" href="https://eures.europa.eu/index_en" target="_blank" rel="noopener">بوابة EURES الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="train" data-s="roll" data-fl="sci eng health">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">وظائف بحثية</span><span class="tag type">دكتوراه</span></div>
+        <h3>EURAXESS: وظائف ومنح بحثية</h3>
+        <div class="country">أوروبا</div>
+        <p>بوابة المفوضية الأوروبية لوظائف الباحثين ومناصب الدكتوراه (تشمل شبكات ماري كوري) في العلوم والهندسة والطب والعلوم الإنسانية.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح دائما</b> — لكل إعلان موعده</div>
+        <div class="meta">الجهة: المفوضية الأوروبية · اقرأ شروط الجنسية والخبرة في كل إعلان</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">euraxess.ec.europa.eu</span></div>
+          <a class="go" href="https://euraxess.ec.europa.eu/jobs/search" target="_blank" rel="noopener">بوابة EURAXESS الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="vol" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول بالكامل</span><span class="tag type">تطوع فردي</span></div>
+        <h3>فيلق التضامن الأوروبي: تطوع فردي</h3>
+        <div class="country">دول الاتحاد الأوروبي والدول المشمولة</div>
+        <p>تطوع من شهرين إلى 12 شهرا (وأحيانا أسبوعين فأكثر) في مشاريع اجتماعية وبيئية وثقافية، مع تذاكر السفر والدعم اللغوي والتدريب. السكن والمعيشة يغطيها المشروع.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح طوال السنة</b> — سجل في البوابة ولكل مشروع موعده</div>
+        <div class="warn">الأهلية حسب بلد الإقامة: راجع قائمة الدول المشمولة قبل التسجيل.</div>
+        <div class="meta">العمر: 18–30 عند بدء النشاط · المشاركون من مصر والأردن ولبنان وليبيا والمغرب وفلسطين وسوريا وتونس والجزائر (إضافة لدول الاتحاد). الكويت والسودان غير مدرجتين في قائمة الدول الرسمية.</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">youth.europa.eu</span></div>
+          <a class="go" href="https://youth.europa.eu/solidarity/activity_en" target="_blank" rel="noopener">صفحة الأنشطة الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="vol" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول</span><span class="tag type">تطوع جماعي</span></div>
+        <h3>فيلق التضامن: فرق التطوع</h3>
+        <div class="country">دول الاتحاد الأوروبي والدول المشمولة</div>
+        <p>مجموعات من 10 إلى 40 شابا من دولتين على الأقل يتطوعون معا من أسبوعين إلى شهرين. تغطية السكن والطعام ومصروف شخصي صغير.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح طوال السنة</b> — حسب مشاريع المنظمات</div>
+        <div class="meta">العمر: 18–30 · راجع صفحة الدول المشمولة لبلد إقامتك</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">youth.europa.eu</span></div>
+          <a class="go" href="https://youth.europa.eu/solidarity/activity_en" target="_blank" rel="noopener">صفحة الأنشطة الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="vol" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">مدفوع</span><span class="tag type">تدريب أو وظيفة</span></div>
+        <h3>فيلق التضامن: تدريب ووظائف</h3>
+        <div class="country">دول الاتحاد الأوروبي والدول المشمولة</div>
+        <p>تدريب من 2 إلى 6 أشهر ووظائف من 3 إلى 12 شهرا، تدفعها الجهة المشغلة، مع دعم لغوي وتدريب وبدل انتقال وتغطية تكاليف السفر.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح طوال السنة</b></div>
+        <div class="meta">العمر: 18–30 · راجع صفحة الدول المشمولة لبلد إقامتك</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">youth.europa.eu</span></div>
+          <a class="go" href="https://youth.europa.eu/solidarity/activity_en" target="_blank" rel="noopener">صفحة الأنشطة الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="vol" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">ممول</span><span class="tag type">مشروع مجتمعي</span></div>
+        <h3>فيلق التضامن: مشاريع التضامن</h3>
+        <div class="country">بلد إقامتك</div>
+        <p>فريق من 5 شباب على الأقل ينفذ مشروعا لخدمة مجتمعه المحلي لمدة 2 إلى 12 شهرا، بتمويل من البرنامج.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> التقديم: <b>مفتوح طوال السنة</b> عبر بوابة الفيلق</div>
+        <div class="meta">تسجيل كل أعضاء الفريق في البوابة · راجع صفحة الدول المشمولة</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">youth.europa.eu</span></div>
+          <a class="go" href="https://youth.europa.eu/solidarity/young-people/solidarity-projects_en" target="_blank" rel="noopener">صفحة مشاريع التضامن الرسمية ↗</a>
+        </div>
+      </div>
+
+      <div class="opp" data-c="vol" data-s="roll" data-fl="all">
+        <div class="tags"><span class="tag roll">تقديم متجدد</span><span class="tag type">دليل</span><span class="tag type">تطوع</span></div>
+        <h3>كيف تجد فرصة التطوع المناسبة</h3>
+        <div class="country">أوروبا وخارجها</div>
+        <p>دليل رسمي من بوابة الشباب الأوروبية لاختيار برنامج التطوع وتقييم المنظمات قبل التقدم.</p>
+        <div class="deadline"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> محدّث: <b>أبريل 2026</b></div>
+        <div class="meta">الجهة: بوابة الشباب الأوروبية</div>
+        <div class="src">
+          <div class="src-l"><span class="src-t">المصدر الرسمي</span><span class="src-d" dir="ltr">youth.europa.eu</span></div>
+          <a class="go" href="https://youth.europa.eu/go-abroad/volunteering/how-find-your-perfect-volunteering-match_en" target="_blank" rel="noopener">الدليل الرسمي ↗</a>
+        </div>
       </div>
 
     </div>
@@ -251,7 +600,7 @@
   <div class="wrap about">
     <div>
       <h2>عن الموقع</h2>
-      <p>فرص أوروبا مشروع عربي مستقل هدفه تقريب فرص التعلم والتطوع في الاتحاد الأوروبي للشباب العربي. كل فرصة منشورة هنا مربوطة بمصدرها الرسمي، ونراجع الروابط والمواعيد بشكل دوري.</p>
+      <p>فرص أوروبا مشروع عربي مستقل هدفه تقريب فرص التعلم والتطوع في الاتحاد الأوروبي للشباب العربي. كل فرصة منشورة هنا مربوطة بمصدرها الرسمي، ونراجع الروابط والمواعيد كل أسبوع. نعرض أيضا الفرص المغلقة حاليا مع تاريخ آخر دورة، لأن معظمها يتجدد كل سنة.</p>
     </div>
     <div class="note">
       <b>تنبيه:</b> المعلومات من المصادر الرسمية بتاريخ آخر تحديث، وتتحقق دائما من الموعد النهائي في صفحة البرنامج الرسمية قبل التقديم.
@@ -267,15 +616,28 @@
 </footer>
 
 <script>
-  const btns=document.querySelectorAll('.filters button');
-  btns.forEach(b=>b.addEventListener('click',()=>{
-    btns.forEach(x=>x.classList.remove('on'));
-    b.classList.add('on');
-    const f=b.dataset.f;
-    document.querySelectorAll('.opp').forEach(o=>{
-      o.classList.toggle('hidden', f!=='all' && o.dataset.c!==f);
-    });
-  }));
+  (function(){
+    var st={c:'all',s:'all',f:'all'};
+    var cards=[].slice.call(document.querySelectorAll('#oppList .opp'));
+    function apply(){
+      var n=0;
+      cards.forEach(function(el){
+        var ok=(st.c==='all'||el.dataset.c===st.c)&&(st.s==='all'||el.dataset.s===st.s)&&(st.f==='all'||el.dataset.fl.split(' ').indexOf('all')>-1||el.dataset.fl.split(' ').indexOf(st.f)>-1);
+        el.style.display=ok?'':'none'; if(ok)n++;
+      });
+      document.getElementById('cnt').textContent='المعروض الآن: '+n+' فرصة';
+    }
+    function bind(id,attr,key){
+      var btns=[].slice.call(document.querySelectorAll('#'+id+' button'));
+      btns.forEach(function(b){b.addEventListener('click',function(){
+        btns.forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
+        st[key]=b.getAttribute(attr); apply();
+      })});
+    }
+    bind('catF','data-f','c'); bind('stF','data-s','s'); bind('flF','data-fl','f');
+    apply();
+  })();
 </script>
 </body>
 </html>
+
