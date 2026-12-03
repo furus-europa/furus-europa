@@ -114,6 +114,8 @@
   a.cat{display:block;color:inherit;text-decoration:none;cursor:pointer}
   a.cat h3{color:var(--ink)}
   .cat-go{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--blue)}
+  @media(max-width:640px){.nav{flex-wrap:wrap;height:auto;padding:8px 0 6px;row-gap:4px}.nav ul{display:flex!important;width:100%;gap:6px;justify-content:space-between;font-size:13px}.nav ul li{flex:1 1 auto;text-align:center}.nav ul a{display:block;padding:5px 4px;border-radius:999px;background:var(--blue-soft);color:var(--blue)}.nav ul li.hide-m{display:none}}
+  @media(min-width:641px){.nav ul a.nv{white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -122,10 +124,12 @@
   <div class="wrap nav">
     <div class="brand"><span class="flag">★</span> فرص أوروبا</div>
     <ul>
-      <li><a href="#opps">الفرص</a></li>
-      <li><a href="#cats">الأقسام</a></li>
-      <li><a href="#how">كيف نعمل</a></li>
-      <li><a href="#about">عن الموقع</a></li>
+      <li><a class="nv" href="#opps">الفرص</a></li>
+      <li><a class="nv" href="#opps?cat=scholar">منح دراسية</a></li>
+      <li><a class="nv" href="#opps?cat=train">تدريب وعمل</a></li>
+      <li><a class="nv" href="#opps?cat=vol">تطوع</a></li>
+      <li class="hide-m"><a href="#how">كيف نعمل</a></li>
+      <li class="hide-m"><a href="#about">عن الموقع</a></li>
     </ul>
   </div>
 </header>
@@ -684,7 +688,7 @@
     }
     function scrollToList(){
       var t=document.getElementById('opps'); if(!t)return;
-      try{window.scrollTo(0,(window.pageYOffset||document.documentElement.scrollTop||0)+t.getBoundingClientRect().top-66);}catch(e){}
+      try{window.scrollTo(0,(window.pageYOffset||document.documentElement.scrollTop||0)+t.getBoundingClientRect().top-((document.querySelector('header')||{offsetHeight:62}).offsetHeight+6));}catch(e){}
     }
     function fromHash(scroll){
       var h=location.hash||'',i=h.indexOf('?'),str='';
@@ -709,7 +713,7 @@
         document.documentElement.className+=' js';
         document.addEventListener('click',function(ev){
           var el=ev.target||ev.srcElement;
-          while(el&&el.nodeName!=='BUTTON'&&!(el.className&&/(^|\s)cat(\s|$)/.test(el.className)&&el.nodeName==='A')){el=el.parentNode;}
+          while(el&&el.nodeName!=='BUTTON'&&!(el.className&&/(^|\s)(cat|nv)(\s|$)/.test(el.className)&&el.nodeName==='A')){el=el.parentNode;}
           if(!el)return;
           if(el.nodeName==='BUTTON'){
             if(el.parentNode&&/^(catF|stF|flF)$/.test(el.parentNode.id)){handle(el);}
