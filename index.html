@@ -98,6 +98,10 @@
   footer p{font-size:13.5px}
 
   .trust{background:#e9f8f1;border:1px solid #bfe8d6;color:#0b6b4a;border-radius:12px;padding:12px 16px;font-size:14px;margin:0 auto 22px;max-width:760px;text-align:center}
+  .filters,.count{display:none}
+  .js .filters{display:flex}
+  .js .count{display:block}
+  .filters button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
   .filters.sub button{font-size:13px;padding:6px 14px}
   .tag.closed{background:#fde8e8;color:#b42318}
   .count{text-align:center;color:var(--muted);font-size:13px;margin:-8px 0 20px}
@@ -173,25 +177,25 @@
     <div class="update-note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1f4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg> آخر تحديث: <b>3 ديسمبر 2026</b> · تُراجع القائمة وتُحدَّث كل أسبوع</div>
     <div class="trust"><b>كل فرصة هنا لها رابط رسمي.</b> في كل بطاقة صندوق «المصدر الرسمي» يعرض اسم الموقع الأصلي وزرا يفتحه مباشرة. لا نطلب أي مبلغ ولا نتوسط في التقديم. افتح الرابط وتأكد بنفسك قبل أي خطوة.</div>
     <div class="filters" id="catF">
-      <button class="on" data-f="all">الكل (29)</button>
-      <button data-f="scholar">منح دراسية (18)</button>
-      <button data-f="train">تدريب وعمل (6)</button>
-      <button data-f="vol">تطوع (5)</button>
+      <button type="button" class="on" data-f="all">الكل (29)</button>
+      <button type="button" data-f="scholar">منح دراسية (18)</button>
+      <button type="button" data-f="train">تدريب وعمل (6)</button>
+      <button type="button" data-f="vol">تطوع (5)</button>
     </div>
     <div class="filters sub" id="stF">
-      <button class="on" data-s="all">كل الحالات</button>
-      <button data-s="open">مفتوح الآن</button>
-      <button data-s="soon">يفتح قريبا</button>
-      <button data-s="roll">تقديم متجدد</button>
-      <button data-s="closed">مغلق حاليا</button>
+      <button type="button" class="on" data-s="all">كل الحالات</button>
+      <button type="button" data-s="open">مفتوح الآن</button>
+      <button type="button" data-s="soon">يفتح قريبا</button>
+      <button type="button" data-s="roll">تقديم متجدد</button>
+      <button type="button" data-s="closed">مغلق حاليا</button>
     </div>
     <div class="filters sub" id="flF">
-      <button class="on" data-fl="all">كل المجالات</button>
-      <button class="" data-fl="health">طب وصحة</button>
-      <button class="" data-fl="eng">هندسة وتقنية</button>
-      <button class="" data-fl="sci">علوم</button>
-      <button class="" data-fl="arts">فنون وتصميم</button>
-      <button class="" data-fl="soc">إدارة وقانون وسياسة</button>
+      <button type="button" class="on" data-fl="all">كل المجالات</button>
+      <button type="button" class="" data-fl="health">طب وصحة</button>
+      <button type="button" class="" data-fl="eng">هندسة وتقنية</button>
+      <button type="button" class="" data-fl="sci">علوم</button>
+      <button type="button" class="" data-fl="arts">فنون وتصميم</button>
+      <button type="button" class="" data-fl="soc">إدارة وقانون وسياسة</button>
     </div>
     <div class="count" id="cnt"></div>
     <div class="opps" id="oppList">
@@ -618,24 +622,48 @@
 <script>
   (function(){
     var st={c:'all',s:'all',f:'all'};
-    var cards=[].slice.call(document.querySelectorAll('#oppList .opp'));
+    var cards=[];
+    function q(sel,root){return Array.prototype.slice.call((root||document).querySelectorAll(sel));}
+    function has(list,v){return (' '+list+' ').indexOf(' '+v+' ')>-1;}
     function apply(){
-      var n=0;
-      cards.forEach(function(el){
-        var ok=(st.c==='all'||el.dataset.c===st.c)&&(st.s==='all'||el.dataset.s===st.s)&&(st.f==='all'||el.dataset.fl.split(' ').indexOf('all')>-1||el.dataset.fl.split(' ').indexOf(st.f)>-1);
+      var n=0,i,el,ok;
+      for(i=0;i<cards.length;i++){
+        el=cards[i];
+        ok=(st.c==='all'||el.getAttribute('data-c')===st.c)&&(st.s==='all'||el.getAttribute('data-s')===st.s)&&(st.f==='all'||has(el.getAttribute('data-fl'),'all')||has(el.getAttribute('data-fl'),st.f));
         el.style.display=ok?'':'none'; if(ok)n++;
-      });
-      document.getElementById('cnt').textContent='المعروض الآن: '+n+' فرصة';
+      }
+      var c=document.getElementById('cnt'); if(c)c.textContent='المعروض الآن: '+n+' فرصة';
     }
-    function bind(id,attr,key){
-      var btns=[].slice.call(document.querySelectorAll('#'+id+' button'));
-      btns.forEach(function(b){b.addEventListener('click',function(){
-        btns.forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
-        st[key]=b.getAttribute(attr); apply();
-      })});
+    function showAll(){var i;for(i=0;i<cards.length;i++){cards[i].style.display='';}}
+    function setOn(group,btn){
+      var bs=q('button',group),i;
+      for(i=0;i<bs.length;i++){bs[i].className=bs[i].className.replace(/\s*on/g,'');}
+      btn.className=(btn.className+' on').replace(/^\s+/,'');
     }
-    bind('catF','data-f','c'); bind('stF','data-s','s'); bind('flF','data-fl','f');
-    apply();
+    function handle(btn){
+      var group=btn.parentNode, id=group.id, v;
+      if(id==='catF'){v=btn.getAttribute('data-f'); st.c=v;}
+      else if(id==='stF'){v=btn.getAttribute('data-s'); st.s=v;}
+      else if(id==='flF'){v=btn.getAttribute('data-fl'); st.f=v;}
+      else return;
+      setOn(group,btn);
+      try{apply();}catch(e){showAll();}
+      var t=document.getElementById('oppList');
+      if(t&&t.getBoundingClientRect().top<0){try{window.scrollTo(0,(window.pageYOffset||0)+t.getBoundingClientRect().top-80);}catch(e2){}}
+    }
+    function init(){
+      try{
+        cards=q('#oppList .opp');
+        document.documentElement.className+=' js';
+        document.addEventListener('click',function(ev){
+          var el=ev.target||ev.srcElement;
+          while(el&&el.nodeName!=='BUTTON'){el=el.parentNode;}
+          if(el&&el.parentNode&&/^(catF|stF|flF)$/.test(el.parentNode.id)){handle(el);}
+        },false);
+        apply();
+      }catch(e){try{showAll();}catch(e3){}}
+    }
+    if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init,false);}else{init();}
   })();
 </script>
 </body>
