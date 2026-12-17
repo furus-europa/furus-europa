@@ -674,7 +674,7 @@
         bs=q('button',g);
         for(i=0;i<bs.length;i++){
           on=bs[i].getAttribute(G[k][1])===st[k];
-          bs[i].className=bs[i].className.replace(/\s*on/g,'')+(on?' on':'');
+          bs[i].className=bs[i].className.replace(/\s*\bon\b/g,'')+(on?' on':'');
         }
       }
     }
